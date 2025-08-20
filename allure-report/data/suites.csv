@@ -1,0 +1,7 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Wed Aug 20 20:51:27 CST 2025","Wed Aug 20 20:51:27 CST 2025","11","case","test_buy_ticket","TestBuycket","","","test_05",""
+"passed","Wed Aug 20 20:51:26 CST 2025","Wed Aug 20 20:51:26 CST 2025","8","case","test_buy_ticket","TestBuycket","","","test_02",""
+"passed","Wed Aug 20 20:51:26 CST 2025","Wed Aug 20 20:51:26 CST 2025","9","case","test_buy_ticket","TestBuycket","","","test_01",""
+"passed","Wed Aug 20 20:51:27 CST 2025","Wed Aug 20 20:51:27 CST 2025","15","case","test_moviesddetail","TestMovieDetail","","","test_01",""
+"passed","Wed Aug 20 20:51:26 CST 2025","Wed Aug 20 20:51:27 CST 2025","6","case","test_buy_ticket","TestBuycket","","","test_03",""
+"passed","Wed Aug 20 20:51:27 CST 2025","Wed Aug 20 20:51:27 CST 2025","8","case","test_buy_ticket","TestBuycket","","","test_04",""
